@@ -1,7 +1,3 @@
-# main_signed_demo.py
-# Simple test script to demonstrate Problem 4 functionality,
-# including a demonstration of message tampering.
-
 from data_structures import Person, Message
 from signing import attach_keys, send_signed_message, verify_signed_message
 
